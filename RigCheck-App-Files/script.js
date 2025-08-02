@@ -1,0 +1,1 @@
+console.log("RigCheck app loaded.");
